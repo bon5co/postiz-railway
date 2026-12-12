@@ -3,7 +3,7 @@
 # Pinned by digest as well as tag: Postiz runs `prisma db push
 # --accept-data-loss` on every boot, which is forward-only in effect, so a
 # `latest` deploy is an unrequested one-way schema change.
-FROM ghcr.io/gitroomhq/postiz-app:v2.26.1@sha256:7db231e7a04a0ec8a39b37c1d38cfad70d73fee746148cbbecd86d235657ecdf
+FROM ghcr.io/gitroomhq/postiz-app:v2.26.4@sha256:cf0d1bb5be39dc5bbebbae9ba054045df4d78ac74504d7fd49812c144859d230
 
 # curl for the in-container seed calls, gettext-base for envsubst (the stock
 # nginx.conf has a hardcoded listen port and no templating of any kind).
